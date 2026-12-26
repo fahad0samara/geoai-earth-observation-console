@@ -1,0 +1,6 @@
+{
+  "name": "GeoAI Earth Observation Console",
+  "description": "Dark HUD remote-sensing console for Syria agriculture and water monitoring using deterministic synthetic satellite indices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
